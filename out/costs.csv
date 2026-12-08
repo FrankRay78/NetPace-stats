@@ -1,1 +1,2 @@
 Repo,PR,Url,Title,Merged,Closed,CodeLines,TestLines,DocsLines,Risk,HumanReview,BuildCost,VerifyCost,RaisePrCost,PreReviewCost,ChainSubtotalCost,ReviewCost,FollowUp1Cost,FollowUp2Cost,ReviewSubtotalCost,RefreshCost,TotalCost,ModelAndEffort
+"FrankRay78/NetPace",662,https://github.com/FrankRay78/NetPace/pull/662,"Ship Run Records To The Stats Repository",true,"2026-12-08",806,361,44,"High","Detailed",,,,,,1.17,,,1.17,,1.17,"sonnet high: PR Review"

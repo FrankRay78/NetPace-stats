@@ -16,3 +16,5 @@ The same rows as CSV: [costs.csv](costs.csv). Every record: [records.jsonl](reco
 
 | PR | Title | Closed | Code | Tests | Docs | Risk | Human review | Build | Verify | Raise PR | Pre-review | Chain subtotal | Review | Follow-up 1 | Follow-up 2+ | Review subtotal | Refresh | Total cost | Model and effort |
 | --- | --- | --- | ---: | ---: | ---: | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | --- |
+| [NetPace#662](https://github.com/FrankRay78/NetPace/pull/662) | Ship Run Records To The Stats Repository | 2026-12-08 | 806 | 361 | 44 | High | Detailed | | | | | | $1.17 | | | $1.17 | | $1.17 | sonnet high: PR Review |
+| **Total** | | | **806** | **361** | **44** | | | | | | | | **$1.17** | | | **$1.17** | | **$1.17** | |
