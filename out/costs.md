@@ -16,5 +16,3 @@ The same rows as CSV: [costs.csv](costs.csv). Every record: [records.jsonl](reco
 
 | PR | Title | Closed | Code | Tests | Docs | Risk | Human review | Build | Verify | Raise PR | Pre-review | Chain subtotal | Review | Follow-up 1 | Follow-up 2+ | Review subtotal | Refresh | Total cost | Model and effort |
 | --- | --- | --- | ---: | ---: | ---: | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | --- |
-| [stats-test#1](https://github.com/FrankRay78/stats-test/pull/1) | Stats repository test record | 2026-12-08 | 12 | 5 | 1 | Low | Light | | | | | | $0.12 | | | $0.12 | | $0.12 | claude-opus-5-5 high: PR Review |
-| **Total** | | | **12** | **5** | **1** | | | | | | | | **$0.12** | | | **$0.12** | | **$0.12** | |
