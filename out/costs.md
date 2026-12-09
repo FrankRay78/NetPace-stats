@@ -9,12 +9,13 @@ What each closed pull request's automated cycle cost, newest close first, stage 
 - **Build**, **Verify**, **Raise PR**, **Pre-review** — each chain stage's API cost, a stage run more than once summed; **Chain subtotal** is the four added.
 - **Review** — the first review's cost; **Follow-up 1** — the next round's; **Follow-up 2+** — every later round, summed; **Review subtotal** is the three added.
 - **Refresh** — every refresh session, summed. **Total cost** — the subtotals and Refresh added.
+- **Total tokens** — every run's tokens, cache reads and writes included, in millions; empty where any run's could not be read in full.
 - **Model and effort** — what each stage was configured to run on, and the stages that ran on it.
-- An empty cell means nothing was recorded: a stage not run, or a run whose cost could not be read. Every subtotal and total is the sum of the cells beside it. The bottom row sums every row, unmerged pull requests included.
+- An empty cell means nothing was recorded: a stage not run, or a run whose cost or tokens could not be read. Every cost subtotal and total is the sum of the cells beside it. The bottom row sums every row, unmerged pull requests included.
 
 The same rows as CSV: [costs.csv](costs.csv). Every record: [records.jsonl](records.jsonl). Pull requests not yet closed: [open.md](open.md).
 
-| PR | Title | Closed | Code | Tests | Docs | Risk | Human review | Build | Verify | Raise PR | Pre-review | Chain subtotal | Review | Follow-up 1 | Follow-up 2+ | Review subtotal | Refresh | Total cost | Model and effort |
-| --- | --- | --- | ---: | ---: | ---: | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | --- |
-| [NetPace#662](https://github.com/FrankRay78/NetPace/pull/662) | Ship Run Records To The Stats Repository | 2026-12-08 | 806 | 361 | 44 | High | Detailed | | | | | | $1.17 | | | $1.17 | | $1.17 | sonnet high: PR Review |
-| **Total** | | | **806** | **361** | **44** | | | | | | | | **$1.17** | | | **$1.17** | | **$1.17** | |
+| PR | Title | Closed | Code | Tests | Docs | Risk | Human review | Build | Verify | Raise PR | Pre-review | Chain subtotal | Review | Follow-up 1 | Follow-up 2+ | Review subtotal | Refresh | Total cost | Total tokens | Model and effort |
+| --- | --- | --- | ---: | ---: | ---: | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | --- |
+| [NetPace#662](https://github.com/FrankRay78/NetPace/pull/662) | Ship Run Records To The Stats Repository | 2026-12-08 | 806 | 361 | 44 | High | Detailed | | | | | | $1.17 | | | $1.17 | | $1.17 | 2.8M | sonnet high: PR Review |
+| **Total** | | | **806** | **361** | **44** | | | | | | | | **$1.17** | | | **$1.17** | | **$1.17** | **2.8M** | |
