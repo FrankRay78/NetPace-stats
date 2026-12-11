@@ -1,3 +1,4 @@
 Repo,PR,Url,Merged,Closed,CodeLines,TestLines,DocsLines,Risk,HumanReview,BuildCost,VerifyCost,RaisePrCost,PreReviewCost,ChainSubtotalCost,ReviewCost,FollowUp1Cost,FollowUp2Cost,ReviewSubtotalCost,RefreshCost,TotalCost,TotalTokensMillions
+"FrankRay78/NetPace",666,https://github.com/FrankRay78/NetPace/pull/666,true,"2026-12-11",0,77,206,"Low","Detailed",1.32,4.90,0.35,3.86,10.43,2.45,,,2.45,,12.88,24.0
 "FrankRay78/NetPace",665,https://github.com/FrankRay78/NetPace/pull/665,true,"2026-12-10",0,145,187,"Low","Detailed",1.61,4.91,0.34,4.79,11.65,2.66,,,2.66,,14.31,28.6
 "FrankRay78/NetPace",664,https://github.com/FrankRay78/NetPace/pull/664,true,"2026-12-10",27,0,0,"Medium","Detailed",,,,,,0.55,,,0.55,,0.55,1.1
