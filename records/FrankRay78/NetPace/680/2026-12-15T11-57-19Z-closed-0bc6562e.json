@@ -1,0 +1,1 @@
+{"id":"0bc6562e-4906-4e89-aa86-f227b0c33058","run":"Closed","at":"2026-12-15T11:57:19Z","commit":"a5d07fae9c10cf6bd393b8eb478735555b31240c","close":{"title":"Windows Release Checks Without unzip","merged":true,"closedAt":"2026-12-15T11:57:19Z","lines":{"code":{"added":5,"deleted":3},"tests":{"added":0,"deleted":0},"docs":{"added":1,"deleted":1}}}}
