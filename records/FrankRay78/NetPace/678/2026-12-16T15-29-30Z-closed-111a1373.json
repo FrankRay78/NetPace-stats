@@ -1,0 +1,1 @@
+{"id":"111a1373-90c2-45ad-986c-7c63fc4dc6e0","run":"Closed","at":"2026-12-16T15:29:30Z","commit":"f79dac0ea4cbcbd9e90e41575a34bddae474f028","close":{"title":"Freeze Core Public Surface","merged":true,"closedAt":"2026-12-16T15:29:30Z","lines":{"code":{"added":468,"deleted":47},"tests":{"added":102,"deleted":26},"docs":{"added":26,"deleted":6}}}}
