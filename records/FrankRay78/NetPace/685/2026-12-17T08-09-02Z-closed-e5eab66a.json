@@ -1,0 +1,1 @@
+{"id":"e5eab66a-3d69-436f-aae9-6be70edcd12c","run":"Closed","at":"2026-12-17T08:09:02Z","commit":"9bba3c2ec6d4532001b09ba0b53a11e173e5af53","close":{"title":"Freeze CLI Surface","merged":true,"closedAt":"2026-12-17T08:09:02Z","lines":{"code":{"added":120,"deleted":94},"tests":{"added":456,"deleted":364},"docs":{"added":52,"deleted":37}}}}
