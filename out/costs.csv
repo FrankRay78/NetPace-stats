@@ -16,3 +16,4 @@ Repo,PR,Url,Merged,Closed,CodeLines,TestLines,DocsLines,Risk,HumanReview,BuildCo
 "FrankRay78/NetPace",693,https://github.com/FrankRay78/NetPace/pull/693,false,"2026-12-20",174,894,34,"High","Detailed",2.19,5.62,0.31,5.28,13.40,5.25,,,5.25,,18.65,59.8
 "FrankRay78/NetPace",694,https://github.com/FrankRay78/NetPace/pull/694,true,"2026-12-21",165,743,34,"High","Detailed",2.48,3.69,0.32,1.22,7.71,5.64,1.26,,6.90,,14.61,35.5
 "FrankRay78/NetPace",699,https://github.com/FrankRay78/NetPace/pull/699,true,"2026-12-22",36,196,14,"Medium","Detailed",1.50,3.24,0.34,0.69,5.77,2.84,,,2.84,,8.61,23.5
+"FrankRay78/NetPace",700,https://github.com/FrankRay78/NetPace/pull/700,true,"2026-12-22",15,190,18,"Medium","Detailed",0.79,1.85,0.34,3.29,6.27,2.58,,,2.58,,8.85,19.0
