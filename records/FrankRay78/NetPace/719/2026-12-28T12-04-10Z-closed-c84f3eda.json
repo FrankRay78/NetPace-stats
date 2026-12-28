@@ -1,0 +1,1 @@
+{"id":"c84f3eda-5270-40a7-9750-56b8ec24a4b1","run":"Closed","at":"2026-12-28T12:04:10Z","commit":"f4542327ac6d9f0e1fdf401ad15b9475e44d7249","close":{"title":"Remove Pre 1 0 Wording","merged":true,"closedAt":"2026-12-28T12:04:10Z","lines":{"code":{"added":6,"deleted":5},"tests":{"added":3,"deleted":5},"docs":{"added":26,"deleted":15}}}}
