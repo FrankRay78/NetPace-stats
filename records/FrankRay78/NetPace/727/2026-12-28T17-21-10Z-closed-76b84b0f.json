@@ -1,0 +1,1 @@
+{"id":"76b84b0f-ed14-4dbe-9ba3-a9ffb8c76b0c","run":"Closed","at":"2026-12-28T17:21:10Z","commit":"a85b25c86e141ccdcbeab6bf917dcacacd1526bd","close":{"title":"Load Gaffer From Its Plugin Folder","merged":true,"closedAt":"2026-12-28T17:21:10Z","lines":{"code":{"added":13,"deleted":6},"tests":{"added":3,"deleted":0},"docs":{"added":7,"deleted":7}}}}
