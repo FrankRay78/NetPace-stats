@@ -8,6 +8,7 @@ The record schema belongs to gaffer, and so does every script that checks record
 
 ## Layout
 
+- `sources.txt` lists the repositories whose records are accepted here, one `<owner>/<name>` per line. See *Which sources are accepted*, below.
 - `records/<owner>/<repo>/<pr>/` holds one JSON file per record, named `<at>-<run>-<id8>.json`:
   - `<at>` is the record's time, with its colons changed to dashes.
   - `<run>` is its run in lower case, with spaces changed to dashes (`raise-pr`, `review-2`).
@@ -24,6 +25,16 @@ The record schema belongs to gaffer, and so does every script that checks record
 
 - **Gaffer Record** (`gaffer-record.yml`) is dispatched with a pull request number and a record bundle. It checks the bundle, writes any records not already here, rebuilds `out/` and commits once. The two workflows share one queue, so their commits land one at a time.
 - **Gaffer Rebuild** (`gaffer-rebuild.yml`) rebuilds `out/` from `records/` and commits it if it changed. Run it by hand after correcting a record.
+
+## Which sources are accepted
+
+Only the repositories listed in [`sources.txt`](sources.txt) can have records stored here. A delivery from any other fails its **Gaffer Record** run, which names the repository, and stores nothing. The sender is not told.
+
+- Capitals count, so spell an entry as GitHub spells the repository. If NetPace is renamed or transferred, change its entry too.
+- An empty list, or one holding an invalid entry, refuses every delivery.
+- After correcting the list, re-run the failed run to store its records.
+
+The list guards against mistakes only, such as a copy of NetPace whose settings still name this repository. Gaffer's [`docs/chain.md`](https://github.com/FrankRay78/gaffer-claude/blob/main/docs/chain.md) describes the file in full, under *Setting up a stats repository*.
 
 ## Correcting a record
 
